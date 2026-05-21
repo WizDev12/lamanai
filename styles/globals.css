@@ -1,0 +1,80 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --background: #f5f0e8;
+  --foreground: oklch(0.145 0 0);
+  --card: #ffffff;
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: #030213;
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.95 0.0058 264.53);
+  --secondary-foreground: #030213;
+  --muted: #ececf0;
+  --muted-foreground: #717182;
+  --accent: #e9ebef;
+  --accent-foreground: #030213;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(0, 0, 0, 0.1);
+  --input: transparent;
+  --input-background: #f3f3f5;
+  --switch-background: #cbced4;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: #030213;
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+
+  /* Lamanai color palette — deep jungle, Maya gold, New River teal, limestone cream */
+  --teal-dark: #1a3a2a;
+  --teal-primary: #2a7f6f;
+  --teal-medium: #2a7f6f;
+  --turquoise-primary: #2a7f6f;
+  --turquoise-light: #3a9f8f;
+  --turquoise-bright: #4ab9a9;
+  --orange-primary: #c9a84c;
+  --orange-bright: #d9b85c;
+  --lime-primary: #b8973a;
+  --lime-bright: #c9a84c;
+
+  /* Jungle / Maya palette */
+  --jungle-green: #1a3a2a;
+  --jungle-light: #2a4a3a;
+  --jungle-fresh: #1a3a2a;
+  --forest-green: #0f2a1a;
+  --sunny-yellow: #c9a84c;
+  --sky-blue: #2a7f6f;
+  --earth-brown: #8b6f47;
+
+  /* Extended color scales */
+  --lime-50: #fdf8ec;
+  --turquoise-50: #f0faf8;
+  --turquoise-600: #2a7f6f;
+  --orange-50: #fdf8ec;
+  --orange-600: #b8973a;
+  --green-50: #f0fdf4;
+  --green-100: #dcfce7;
+  --green-700: #1a3a2a;
+  --red-50: #fef2f2;
+  --red-200: #fecaca;
+  --red-500: #ef4444;
+  --red-600: #dc2626;
+  --red-700: #b91c1c;
+}
+
+.dark {
